@@ -17,7 +17,7 @@ _Note: you may skip this section if you know how to create a standard, single-pl
 
 Once both the Core and NetherPortals plugins are installed on your server:
 
-1. Log in as an administrator or op.
+1. Log in to your server.
 2. Gather up at least 10 [obsidian](http://www.minecraftwiki.net/wiki/Obsidian), as well as a [flint and steel](http://www.minecraftwiki.net/wiki/Flint_and_steel).
 3. Create a [portal](http://www.minecraftwiki.net/wiki/Portal) in the usual (single-player style) shape. It should have an internal size of **2 x 3** blocks and a total external size of **4 x 5** blocks.
 4. Light one of the inside surfaces on fire with the flint and steel.
@@ -26,17 +26,17 @@ You should see the inside of your obsidian frame light up with purple portal til
 
 ## Behavior
 
-By default, Nether portals behave exactly the same way they do in single player: they take you to a Nether world. However, with Multiverse 2.0, there are some added features you can use to make your Nether portals even better.
+By default, Nether portals behave similarly to how they do in single player: they take you to a Nether world. However, with Multiverse 2.0, there are some added features you can use to make your Nether portals even better; moreover, Multiverse 2.0 makes one Nether per world, instead of having one Nether overall.
 
 ### Standard
 
 When you have multiple worlds, what does it mean to go "to the nether"? With Multiverse, the nether gets interpreted following a few simple rules:
 
 * Each world gets **its own nether** by default.
-* For a world named `X`, the nether world is named `X_nether`.
-* If a nether exists for a world (e.g. `X_nether` is already a world), the portal takes you there. Otherwise, **nether portals do nothing** - the plugin will not create a nether world for you.
+* For a world named `X`, the Nether world is named `X_nether`.
+* If a Nether exists for a world (e.g. `X_nether` is already a world), the portal takes you there. Otherwise, **nether portals do nothing** - the plugin will not create a nether world for you. (The converse is also true, for players already in the Nether.)
 
-Without any customization, that's it. Each world gets a separate nether, and those worlds behave **just like any other Multiverse world** - the only difference is that they have `_nether` at the end of their names. (Bold users can even change the suffix in the Multiverse-NetherPortals configuration file.)
+Without any customization, that's it. Each world gets a separate Nether, and those worlds behave **just like any other Multiverse world** - the only difference is that they have `_nether` at the end of their names. (Bold users can even change the suffix in the Multiverse-NetherPortals configuration file.)
 
 ### Customizing ("linking")
 
