@@ -60,11 +60,11 @@ Linking and unlinking works in both normal and nether worlds - you can leave wor
 
 ## World scaling
 
-By default, the standard Minecraft Nether uses something called "distance scaling" - for every chunk you walk in the Nether, it's equivalent to eight chunks in your regular world. A similar effect is - naturally - possible using Multiverse. But first, we need to take a brief diversion into how the scaling works.
+By default, the standard single-player Minecraft Nether uses something called "distance scaling" - for every chunk you walk in the Nether, it's equivalent to eight chunks in your regular world. A similar effect is - naturally - possible using Multiverse. But first, we need to take a brief diversion into how the scaling works.
 
 ### A little math
 
-To begin, every world has a "scaling" associated with it. This scaling can be any number - 1, 2, 100, and 0.42 are all valid scaling values. Using these values, we then say that the "scaling factor" from world `X` to world `Y` is:
+To begin, every world has a "scaling" associated with it. This scaling can be any positive number: 1, 2, 100, and 0.42 are all valid scaling values. Using these values, we then say that the "scaling factor" from world `X` to world `Y` is:
 
     SF(X,Y) = scaling(X) / scaling(Y)
 
