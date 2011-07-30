@@ -68,7 +68,7 @@ To begin, every world has a "scaling" associated with it. This scaling can be an
 
     SF(X,Y) = scaling(X) / scaling(Y)
 
-So if world `X` has scaling 6 and world `Y` has scaling 2, then the scaling factor between `X` and `Y` is 3.
+So if world `X` has scaling 6 and world `Y` has scaling 2, then the scaling factor from `X` to `Y` is 3.
 
 ### What does it all mean?
 
@@ -80,7 +80,7 @@ For the more mathematically inclined, this can also be expressed as:
 
     dist(Y) = SF(X,Y) * dist(X) = (scaling(X) / scaling(Y)) * dist(X)
 
-Let's consider an example. Once again, we have our two worlds `X` and `Y`. Say that `X` has scaling 2 and `Y` has scaling 1; then the scaling factor of `X` to `Y` is 2. Now our friendly player Alice walks 100 blocks in world `X`; that's the same as walking **200** blocks in world `Y`. Player Bob, on the other hand, isn't so smart: he walks 100 blocks in world `Y`, then moves to world `X` and finds out he's only gone **50** blocks.
+Let's consider an example. Once again, we have our two worlds `X` and `Y`. Say that `X` has scaling 2 and `Y` has scaling 1; then the scaling factor from `X` to `Y` is 2. Now our friendly player Alice walks 100 blocks in world `X`; that's the same as walking **200** blocks in world `Y`. Player Bob, on the other hand, isn't so smart: he walks 100 blocks in world `Y`, then moves to world `X` and finds out he's only gone **50** blocks.
 
 How does this work? Look at the math:
 
