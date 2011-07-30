@@ -2,7 +2,7 @@ The Nether is an important part of Minecraft - without it, players wouldn't get 
 
 ## What you need
 
-You'll need to install the [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki) and Multiverse-NetherPortals plugins. There are no other dependencies.
+You'll need to install the [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki) and Multiverse-NetherPortals plugins. You will also need to be running **CraftBukkit build 1024 or newer**.
 
 ## Getting started
 
@@ -10,9 +10,23 @@ _Note: you may skip this section if you know how to create a standard, single-pl
 
 Once both the Core and NetherPortals plugins are installed on your server:
 
-1. log in as an administrator or op.
+1. Log in as an administrator or op.
 2. Gather up at least 10 [obsidian](http://www.minecraftwiki.net/wiki/Obsidian), as well as a [flint and steel](http://www.minecraftwiki.net/wiki/Flint_and_steel).
 3. Create a [portal](http://www.minecraftwiki.net/wiki/Portal) in the usual (single-player style) shape. It should have an internal size of **2 x 3** blocks and a total external size of **4 x 5** blocks.
 4. Light one of the inside surfaces on fire with the flint and steel.
 
 You should see the inside of your obsidian frame light up with purple portal tiles. Congratulations - you made a nether portal!
+
+## Behavior
+
+By default, nether portals behave exactly the same way they do in single player: they take you to a nether world. However, with Multiverse 2.0, there are some added features you can use to make your nether portals even better.
+
+### Standard
+
+When you have multiple worlds, what does it mean to go "to the nether"? With Multiverse, the nether gets interpreted following a few simple rules:
+
+* Each world gets **its own nether** by default.
+* For a world named "X", the nether world is named "X_nether".
+* If a nether exists for a world (e.g. "X_nether" is already a world), the portal takes you there. Otherwise, it makes a new nether.
+
+Without any customization, that's it. Each world gets a separate nether, and those worlds behave **just like any other Multiverse world** - the only difference is that they have "_nether" at the end of their names. (Bold users can even change the suffix in the Multiverse-NetherPortals configuration file.)
