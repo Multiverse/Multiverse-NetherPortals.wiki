@@ -26,7 +26,17 @@ By default, nether portals behave exactly the same way they do in single player:
 When you have multiple worlds, what does it mean to go "to the nether"? With Multiverse, the nether gets interpreted following a few simple rules:
 
 * Each world gets **its own nether** by default.
-* For a world named "X", the nether world is named "X_nether".
-* If a nether exists for a world (e.g. "X_nether" is already a world), the portal takes you there. Otherwise, it makes a new nether.
+* For a world named `X`, the nether world is named `X_nether`.
+* If a nether exists for a world (e.g. `X_nether` is already a world), the portal takes you there. Otherwise, it makes a new nether.
 
-Without any customization, that's it. Each world gets a separate nether, and those worlds behave **just like any other Multiverse world** - the only difference is that they have "_nether" at the end of their names. (Bold users can even change the suffix in the Multiverse-NetherPortals configuration file.)
+Without any customization, that's it. Each world gets a separate nether, and those worlds behave **just like any other Multiverse world** - the only difference is that they have `_nether` at the end of their names. (Bold users can even change the suffix in the Multiverse-NetherPortals configuration file.)
+
+### Customizing ("linking")
+
+Inevitably, there are users who want to use Nether-style portals to teleport to other regular worlds. With Multiverse-NetherPortals, this is easy! Just link the two worlds together.
+
+"Linking" worlds involves setting the destination of nether portals in one world (call it `X`) to another specific, usually non-nether, world (call it `Y`). To link all the Nether portals in `X` to world `Y`, run:
+
+    /mvnp link X Y
+
+Now, when your players step into a Nether portal in world `X`, they'll be taken to world `Y` instead of world `X_nether`. What's more: all the normal Nether options still apply, including portal auto-creation (if specified) and distance scaling.
