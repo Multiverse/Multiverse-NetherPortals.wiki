@@ -4,6 +4,7 @@ The Nether is an important part of Minecraft - without it, players wouldn't get 
 
 * Create Nether portals like you would in single-player.
 * Nether portals in world `X` look for a world called `X_nether`, and take you there if it exists.
+* Nether portals in world `X_nether` look for a world called `X`, and take you there if it exists.
 * Redirect Nether portals by "linking" two worlds: `/mvnp link X Y`.
 
 ## What you need
@@ -25,7 +26,7 @@ You should see the inside of your obsidian frame light up with purple portal til
 
 ## Behavior
 
-By default, nether portals behave exactly the same way they do in single player: they take you to a nether world. However, with Multiverse 2.0, there are some added features you can use to make your nether portals even better.
+By default, Nether portals behave exactly the same way they do in single player: they take you to a Nether world. However, with Multiverse 2.0, there are some added features you can use to make your Nether portals even better.
 
 ### Standard
 
@@ -54,3 +55,35 @@ Of course, what good would world linking be without world **un**linking? You can
     /mvnp unlink X Y
 
 After that command, Nether portals in world `X` will once again lead to world `X_nether`.
+
+Linking and unlinking works in both normal and nether worlds - you can leave world `X` pointing to `X_nether`, then link `X_nether` to world `Y`. More complicated configurations like this can literally let your users walk "through hell and into another world."
+
+## World scaling
+
+By default, the standard Minecraft Nether uses something called "distance scaling" - for every chunk you walk in the Nether, it's equivalent to eight chunks in your regular world. A similar effect is - naturally - possible using Multiverse. But first, we need to take a brief diversion into how the scaling works.
+
+### A little math
+
+To begin, every world has a "scaling" associated with it. This scaling can be any number - 1, 2, 100, and 0.42 are all valid scaling values. Using these values, we then say that the "scaling factor" from world `X` to world `Y` is:
+
+    SF(X,Y) = scaling(X) / scaling(Y)
+
+So if world `X` has scaling 6 and world `Y` has scaling 2, then the scaling factor between `X` and `Y` is 3.
+
+### What does it all mean?
+
+We've tossed around a bunch of numbers here, but what exactly is a scaling factor? This definition is very important in world scaling, so remember it well:
+
+**The scaling factor from `X` to `Y` is how far in `Y` you can go by walking in `X`.**
+
+For the more mathematically inclined, this can also be expressed as:
+
+    dist(Y) = SF(X,Y) * dist(X) = (scaling(X) / scaling(Y)) * dist(X)
+
+Let's consider an example. Once again, we have our two worlds `X` and `Y`. Say that `X` has scaling 2 and `Y` has scaling 1; then the scaling factor of `X` to `Y` is 2. Now our friendly player Alice walks 100 blocks in world `X`; that's the same as walking **200** blocks in world `Y`. Player Bob, on the other hand, isn't so smart: he walks 100 blocks in world `Y`, then moves to world `X` and finds out he's only gone **50** blocks.
+
+How does this work? Look at the math:
+
+* For Alice: `dist(Y) = (2 / 1) * 100 = 200`
+* For Bob: `dist(X) = (1 / 2) * 100 = 50`
+
