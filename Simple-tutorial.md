@@ -9,7 +9,11 @@ The Nether is an important part of Minecraft - without it, players wouldn't get 
 
 ## What you need
 
-You'll need to install the [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki) and Multiverse-NetherPortals plugins. You will also need to be running **CraftBukkit build 1024 or newer**.
+Before you begin to use Nether portals, you'll need...
+
+* To install the [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki) and Multiverse-NetherPortals plugins.
+* To be running **CraftBukkit build 1024 or newer**.
+* To **have Nether enabled** in your `server.properties` file (set the line `allow-nether=true`).
 
 ## Getting started
 
