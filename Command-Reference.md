@@ -29,7 +29,7 @@ Sets the destination world of nether portals in another
 #### Details:
 The link command allows you to basically set the destination of nether portals in a certain world. This will set ALL portals in the FROM\_WORLD to the TO\_WORLD. If a FROM\_WORLD is not specified, the current world is used. The console requires both parameters.
 
-This will **override** the standard [[Multiverse-NetherPortals respawning]].
+This will **override** the standard [[Multiverse-NetherPortals config]].
 
 [Back to Top](#top)
 
