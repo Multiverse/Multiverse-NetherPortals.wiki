@@ -1,4 +1,4 @@
-# MV-NetherPortals Command Reference
+# NetherPortals Command Reference
 ## <a name="top"></a>Index
 1. [Introduction](#intro)
 1. [Link Command](#link)
