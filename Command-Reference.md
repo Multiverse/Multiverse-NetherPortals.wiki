@@ -66,7 +66,10 @@ Displays all Nether Portal Links that exist.
 #### Aliases:
 `/mvnp show ...`   
 `/mvnps ...`   
-`/mvnpshow ...`
+`/mvnpshow ...`   
+`/mvnp list ...`   
+`/mvnpli ...`   
+`/mvnplist ...`
 #### Permission:
 `multiverse.netherportals.show`   
 **DOES** require OP
