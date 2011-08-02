@@ -1,4 +1,5 @@
 # NetherPortals Command Reference
+If you're looking for the [Multiverse-core](https://github.com/Herocraft/Multiverse-Core/wiki/Command-Reference) or [Multiverse-Portals](https://github.com/Herocraft/Multiverse-Portals/wiki/Command-Reference) Command References, click the links!
 ## <a name="top"></a>Index
 1. [Introduction](#intro)
 1. [Link Command](#link)
