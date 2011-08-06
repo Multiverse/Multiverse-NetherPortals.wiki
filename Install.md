@@ -1,3 +1,4 @@
+# Installing NetherPortals
 NetherPortals is very easy to install.
 
 ## Step 1: Make sure you have at least CraftBukkit 1042
