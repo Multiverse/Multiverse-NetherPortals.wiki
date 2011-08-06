@@ -47,7 +47,7 @@ Removes a NetherPortal world link
 #### Permission:
 `multiverse.netherportals.unlink`
 #### Details:
-The Unlink command is basically the opposite of the [Link Command](#link). It allows you to remove the links you created there without ever having to touch a config file. It obviously will not let you remove links that do not exist. It only takes the `FROM_WORLD`.
+The Unlink command is basically the opposite of the [[Link Command|Command-Reference#link]]. It allows you to remove the links you created there without ever having to touch a config file. It obviously will not let you remove links that do not exist. It only takes the `FROM_WORLD`.
 
 Let's say you have the portals in `world` linked to `world_sky`, like this: `world -> world_sky`. If you wanted to remove this link, you would simply type `/mvnp unlink world` or if **you** were standing in `world` you could just type `/mvnp unlink` and that will unlink the current world.
 
