@@ -5,19 +5,18 @@ The Nether is an important part of Minecraft - without it, players wouldn't get 
 * Create Nether portals like you would in single-player.
 * Nether portals in world `X` look for a world called `X_nether`, and take you there if it exists.
 * Nether portals in world `X_nether` look for a world called `X`, and take you there if it exists.
-* Redirect Nether portals by "linking" two worlds: `/mvnp link X Y`.
+* Redirect Nether portals by "linking" two worlds: `[[/mvnp link X Y|Command-Reference#wiki-link]]`.
 
 ## What you need
 
 Before you begin to use Nether portals, you'll need...
 
-* To install the [Multiverse-Core](https://github.com/Herocraft/Multiverse-Core/wiki) and Multiverse-NetherPortals plugins.
-* To be running **CraftBukkit build 1042 or newer**.
+* [[To install Multiverse-NetherPortals]|Installing-Nether-Portals].
 * To **have Nether enabled** in your `server.properties` file (set the line `allow-nether=true`).
 
 ## Getting started
 
-_Note: you may skip this section if you know how to create a standard, single-player-style portal._
+_Note: you may skip this section if you know how to create a standard, single-player-style nether portal._
 
 Once both the Core and NetherPortals plugins are installed on your server:
 
@@ -30,7 +29,7 @@ You should see the inside of your obsidian frame light up with purple portal til
 
 ## Behavior
 
-By default, Nether portals behave similarly to how they do in single player: they take you to a Nether world. However, with Multiverse 2.0, there are some added features you can use to make your Nether portals even better; moreover, Multiverse 2.0 makes one Nether per world, instead of having one Nether overall.
+By default, Nether portals behave similarly to how they do in single player: they take you to a Nether world. However, with Multiverse 2.0, there are some added features you can use to make your Nether portals even better; moreover, Multiverse 2.0 makes one Nether per world a reality, instead of having one Nether overall.
 
 ### Standard
 
@@ -38,7 +37,7 @@ When you have multiple worlds, what does it mean to go "to the nether"? With Mul
 
 * Each world gets **its own nether** by default.
 * For a world named `X`, the Nether world is named `X_nether`.
-* If a Nether exists for a world (e.g. `X_nether` is already a world), the portal takes you there. Otherwise, **nether portals do nothing** - the plugin will not create a nether world for you. (The converse is also true, for players already in the Nether.)
+* If a Nether exists for a world (e.g. `X_nether` is already a world), the portal takes you there. Otherwise, **nether portals do nothing in that world** - the plugin will not create a nether world for you. (The converse is also true, for players already in the Nether.)
 
 Without any customization, that's it. Each world gets a separate Nether, and those worlds behave **just like any other Multiverse world** - the only difference is that they have `_nether` at the end of their names. (Bold users can even change the suffix in the Multiverse-NetherPortals configuration file.)
 
