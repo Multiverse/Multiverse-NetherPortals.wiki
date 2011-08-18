@@ -32,7 +32,7 @@ This will **override** the standard [[Multiverse-NetherPortals config]].
 
 [Back to Top](#wiki-top)
 
-## <a name="list"></a>Unlink Command
+## <a name="unlink"></a>Unlink Command
 #### Description:
 Removes a NetherPortal world link
 #### Usage:
