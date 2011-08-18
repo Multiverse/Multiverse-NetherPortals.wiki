@@ -41,7 +41,7 @@ When you have multiple worlds, what does it mean to go "to the nether"? With Mul
 
 Without any customization, that's it. Each world gets a separate Nether, and those worlds behave **just like any other Multiverse world** - the only difference is that they have `_nether` at the end of their names. (Bold users can even change the suffix in the Multiverse-NetherPortals configuration file.)
 
-### <a name="linking">Customizing ("linking")</a>
+### <a name="linking"></a>Customizing ("linking")
 
 Inevitably, there are users who want to use Nether-style portals to teleport to other regular worlds. With Multiverse-NetherPortals, this is easy! Just link the two worlds together.
 
