@@ -10,6 +10,8 @@
  * Installing [[Multiverse-NetherPortals|Installing-Nether-Portals]]
  * The [[Simple Tutorial]]
 
+---
+
 ## Advanced
 
  * A Complete [[Command Reference]]
