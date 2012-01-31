@@ -4,7 +4,7 @@
 ---
 <center>Do you have a question? See if it's answered in the [[FAQ]]!</center>  
 
-### <center>Start Here >> [[Tutorial|Basic portal tutorial]] << Start Here</center>
+### <center>Start Here >> [[Tutorial|Simple Tutorial]] << Start Here</center>
 
 
 ## Basics
