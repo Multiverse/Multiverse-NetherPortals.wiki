@@ -8,13 +8,9 @@
 
 
 ## Basics
-
  * Installing [[Multiverse-NetherPortals|Installing-Nether-Portals]]
  * The [[Simple Tutorial]]
 
----
-
 ## Advanced
-
  * A Complete [[Command Reference]]
  * Some notes on [world scaling](https://github.com/Multiverse/Multiverse-Core/wiki/World-properties#scale)
