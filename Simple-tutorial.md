@@ -1,4 +1,4 @@
-The Nether is an important part of Minecraft - without it, players wouldn't get some of the coolest (and rarest) materials in the game, nor the chance to fight zombie pigmen and ghasts. But should Multiverse stop you from using the Nether? **Of course not!** This article explains an easy way of setting up a portal to the Nether from any Multiverse-managed world.
+The Nether is an important part of Minecraft - without it, players wouldn't get some of the coolest (and rarest) materials in the game, nor the chance to fight zombie pigmen and ghasts. But should Multiverse stop you from using the Nether? **Of course not!** This article explains an easy way of **setting up multiple Nether worlds managed by Multiverse**.
 
 ## Summary
 
