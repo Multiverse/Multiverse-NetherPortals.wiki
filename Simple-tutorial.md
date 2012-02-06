@@ -12,7 +12,6 @@ The Nether is an important part of Minecraft - without it, players wouldn't get 
 Before you begin to use Nether portals, you'll need...
 
 * [[To install Multiverse-NetherPortals|Installing-Nether-Portals]].
-* To **have Nether enabled** in your `server.properties` file (set the line `allow-nether=true`).
 
 ## Getting started
 
