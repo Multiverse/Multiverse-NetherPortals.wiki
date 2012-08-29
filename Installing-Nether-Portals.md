@@ -1,7 +1,7 @@
 Multiverse-NetherPortals is very easy to install.
 
 ### Step 1: Make sure you have at least CraftBukkit Recommended Build(RB)
-I don't know where the current downloads are :(
+Grab latest version [here] (http://dl.bukkit.org/)
 
 ### Step 2: Make sure you have the very latest Multiverse-Core Awesome Build(AB)
 Grab latest version from [here](http://dev.bukkit.org/server-mods/multiverse-core/files/). Put it in your plugins folder.
