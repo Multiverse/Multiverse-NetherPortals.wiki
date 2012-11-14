@@ -46,17 +46,17 @@ Inevitably, there are users who want to use Nether-style portals to teleport to 
 
 "Linking" worlds involves setting the destination of nether portals in one world (call it `X`) to another specific, usually non-nether, world (call it `Y`). To link all the Nether portals in `X` to world `Y`, run:
 
-    /mvnp link X Y
+    /mvnp link {end|nether} X Y
 
-Now, when your players step into a Nether portal in world `X`, they'll be taken to world `Y` instead of world `X_nether`. What's more: all the normal Nether options still apply, including portal auto-creation (if specified) and distance scaling.
+Now, when your players step into a Nether or End portal (depending on what was specified in command) in world `X`, they'll be taken to world `Y` instead of world `X_nether` or `X_the_end`. What's more: all the normal Nether options still apply, including portal auto-creation (if specified) and distance scaling.
 
 Keep in mind that **links are not two-way**. You can link `X` to `Y`, but if `Y` isn't linked back to `X`, nether portals in `Y` will take you to `Y_nether`, not `X`.
 
 Of course, what good would world linking be without world **un**linking? You can remove the link between `X` and `Y` by running:
 
-    /mvnp unlink X Y
+    /mvnp unlink {end|nether} X Y
 
-After that command, Nether portals in world `X` will once again lead to world `X_nether`.
+After that command, Nether or End portals in world `X` will once again lead to world `X_nether` or `X_the_end`.
 
 Linking and unlinking works in both normal and nether worlds - you can leave world `X` pointing to `X_nether`, then link `X_nether` to world `Y`. More complicated configurations like this can literally let your users walk "through hell and into another world."
 
