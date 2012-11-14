@@ -14,11 +14,13 @@ The biggest difference with these commands is the __base__ command will be `/mvn
 #### Description:
 Sets the destination world of nether portals in another
 #### Usage:
-`/mvnp link [FROM_WORLD] {TO_WORLD}`
+`/mvnp link {end|nether} [FROM_WORLD] {TO_WORLD}`
 #### Example:
-`/mvnp link world_nether`
-`/mvnp link Hell Sky`
-`/mvnp link "Spaced World" "Spaced Hell World"`
+`/mvnp link nether world_nether`
+`/mvnp link nether Hell Sky`
+`/mvnp link nether "Spaced World" "Spaced Hell World"`
+`/mvnp link end TheEnd`
+`/mvnp link end Spawn BossWorld`
 #### Aliases:
 `/mvnp link ...`
 `/mvnpl ...`
@@ -26,7 +28,7 @@ Sets the destination world of nether portals in another
 #### Permission:
 `multiverse.netherportals.link`
 #### Details:
-The link command allows you to basically set the destination of nether portals in a certain world. This will set ALL portals in the `FROM_WORLD` to the `TO_WORLD`. If a `FROM_WORLD` is not specified, the current world is used. The console requires both parameters.
+The link command allows you to basically set the destination of end or nether portals in a certain world.  Before specifying any worlds you must specify if this link is for End portals or Nether portals.  This will set ALL end or nether portals in the `FROM_WORLD` to the `TO_WORLD`. If a `FROM_WORLD` is not specified, the current world is used. The console requires both parameters.
 
 This will **override** the standard [[Multiverse-NetherPortals config]].
 
@@ -36,10 +38,12 @@ This will **override** the standard [[Multiverse-NetherPortals config]].
 #### Description:
 Removes a NetherPortal world link
 #### Usage:
-`/mvnp unlink [FROM_WORLD]`
+`/mvnp unlink {end|nether} [FROM_WORLD]`
 #### Example:
-`/mv unlink`
-`/mv unlink world`
+`/mv unlink nether`
+`/mv unlink nether world`
+`/mv unlink end`
+`/mv unlink end world`
 #### Aliases:
 `/mvnp unlink ...`
 `/mvnpu ...`
@@ -48,6 +52,8 @@ Removes a NetherPortal world link
 `multiverse.netherportals.unlink`
 #### Details:
 The Unlink command is basically the opposite of the [Link Command](#wiki-link). It allows you to remove the links you created there without ever having to touch a config file. It obviously will not let you remove links that do not exist. It only takes the `FROM_WORLD`.
+
+You must specify which type of portals to unlink, End or Nether.
 
 Let's say you have the portals in `world` linked to `world_sky`, like this: `world -> world_sky`. If you wanted to remove this link, you would simply type `/mvnp unlink world` or if **you** were standing in `world` you could just type `/mvnp unlink` and that will unlink the current world.
 
