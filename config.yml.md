@@ -2,7 +2,7 @@
 Here is the default config that ships with MV-NetherPortals. Note the version number at the bottom. We will (try to) update this page with newer configs when they ship.
 
 ## Multiverse 2 Portals Sample Config
-```
+```yaml
 # Allows custom prefix/suffix for auto-nether detection.
 netherportals:
     name:
