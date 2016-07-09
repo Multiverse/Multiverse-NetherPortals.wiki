@@ -5,7 +5,7 @@ The Nether is an important part of Minecraft - without it, players wouldn't get 
 * Create Nether portals like you would in single-player.
 * Nether portals in world `X` look for a world called `X_nether`, and take you there if it exists.
 * Nether portals in world `X_nether` look for a world called `X`, and take you there if it exists.
-* Redirect Nether portals by "linking" two worlds: `[[/mvnp link X Y|Command-Reference#wiki-link]]`.
+* Redirect Nether portals by "linking" two worlds: `[[/mvnp link X Y|Command-Reference#link]]`.
 
 ## What you need
 
