@@ -54,7 +54,7 @@ Keep in mind that **links are not two-way**. You can link `X` to `Y`, but if `Y`
 
 Of course, what good would world linking be without world **un**linking? You can remove the link between `X` and `Y` by running:
 
-    /mvnp unlink {end|nether} X Y
+    /mvnp unlink {end|nether} X
 
 After that command, Nether or End portals in world `X` will once again lead to world `X_nether` or `X_the_end`.
 
