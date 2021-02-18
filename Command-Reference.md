@@ -8,7 +8,7 @@ If you're looking for the [Multiverse-core](https://github.com/Multiverse/Multiv
 ## <a name="intro"></a>Introduction
 For a complete reference on how to read this page, please refer to the [Multiverse-Core Command Reference Intro](https://github.com/Multiverse/Multiverse-Core/wiki#intro)
 
-The biggest difference with these commands is the __base__ command will be `/mvnp` rather than `/mv`. This is so you can determine which plugin a command belongs to. `/mvnp` comes from __M__ulti__v__erse-__N__ether__P__ortals. If you want to see the in-game help for only the NetherPortals commands, you can type: [`/mv help mvnp`](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference#wiki-help)
+The biggest difference with these commands is the __base__ command will be `/mvnp` rather than `/mv`. This is so you can determine which plugin a command belongs to. `/mvnp` comes from **M**ulti**v**erse-**N**ether**P**ortals. If you want to see the in-game help for only the NetherPortals commands, you can type: [`/mv help mvnp`](https://github.com/Multiverse/Multiverse-Core/wiki/Command-Reference#wiki-help)
 
 ## <a name="link"></a>Link Command
 #### Description:
